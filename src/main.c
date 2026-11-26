@@ -258,7 +258,7 @@ int main(int argc, char *argv[])
         }
     
     
-    // This is Rendering part dont touch anything if you are shitty UE user!
+    // This is Rendering part dont touch anything!
     // This is sky renders
     
         SDL_SetRenderDrawColor(mainrender, 50, 50, 50, 255);
